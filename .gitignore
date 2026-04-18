@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+
+# Xcode — user-specific
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+**/*.xcodeproj/project.xcworkspace/xcuserdata/
+**/*.xcworkspace/xcuserdata/
+
+# Xcode — build output
+build/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.xcarchive
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+Package.resolved
+
+# CocoaPods / Carthage (unused but future-proof)
+Pods/
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Claude Code local state
+.claude/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Env / secrets — never commit API keys
+.env
+.env.local
+*.local.xcconfig

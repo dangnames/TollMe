@@ -1,0 +1,50 @@
+name: TollTracker
+options:
+  bundleIdPrefix: com.tollme
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "15.0"
+  generateEmptyDirectories: true
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    TARGETED_DEVICE_FAMILY: "1"
+targets:
+  TollTracker:
+    type: application
+    platform: iOS
+    sources:
+      - TollTracker
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.tollme.tolltracker
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: TollTracker/App/Info.plist
+      properties:
+        CFBundleDisplayName: Toll Tracker
+        LSRequiresIPhoneOS: true
+        NSLocationAlwaysAndWhenInUseUsageDescription: "Toll Tracker needs background location access to detect tolls while you drive. Your location data never leaves your device."
+        NSLocationWhenInUseUsageDescription: "Toll Tracker uses your location to detect nearby toll gantries."
+        NSLocationAlwaysUsageDescription: "Toll Tracker needs background location access to detect tolls while you drive. Your location data never leaves your device."
+        UIBackgroundModes:
+          - location
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: true
+          UISceneConfigurations:
+            UIWindowSceneSessionRoleApplication:
+              - UISceneConfigurationName: Default Configuration
+                UISceneDelegateClassName: $(PRODUCT_MODULE_NAME).SceneDelegate
+            CPTemplateApplicationSceneSessionRoleApplication:
+              - UISceneConfigurationName: CarPlay Configuration
+                UISceneDelegateClassName: $(PRODUCT_MODULE_NAME).CarPlaySceneDelegate
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    entitlements:
+      path: TollTracker/App/TollTracker.entitlements

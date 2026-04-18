@@ -1,0 +1,580 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09B192FC8EBF8CBDEB93550D /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBD82A749C26A40E682F49AB /* ExportView.swift */; };
+		09B5AD15C0885FF22A3D1248 /* TripTollResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFBEC8FF34F0ED76B6E119E0 /* TripTollResolver.swift */; };
+		0A92FC60C5E2E3083CB6B78C /* TollPricingAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6B2B786D761A14960735C53 /* TollPricingAPI.swift */; };
+		1508E68AECB481DAFE192BA8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6A2B28557BC56E3EBF6293D1 /* Assets.xcassets */; };
+		226077DAC6B145EC913D4F33 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C9850CA65631F31078D026 /* AppDelegate.swift */; };
+		23AD792DC84756B9F6363ABE /* TollTracker.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 1B6D1C581C603CF0DC118638 /* TollTracker.xcdatamodeld */; };
+		23CB84D6D7229F5E752385CB /* ExportViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FB1935431F6CF0C75E858CB /* ExportViewModel.swift */; };
+		251F88169C8FF9404C00F9B6 /* TollDetectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46918A5B5CCE9E8D35545F41 /* TollDetectionService.swift */; };
+		28B0B34325F7A51CC417E718 /* CarPlayWidgetTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48EDBF0E566BF8C602320737 /* CarPlayWidgetTemplate.swift */; };
+		2F67B5E414250CFF113E13EB /* TripDetectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86765D0D934E8697383F2993 /* TripDetectionService.swift */; };
+		35B1935EF55DD9F6E29219EF /* PriceSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 351E357812AE2D71E89A0583 /* PriceSource.swift */; };
+		36E2BF3DE7CE72ABCF0B692B /* PriceCorrectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E67C3D42924A3BAAAA766A01 /* PriceCorrectionView.swift */; };
+		3B7758A5B9B359312B9FE42D /* SpendingChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C9944A9CFE2CEF8E2F1655E /* SpendingChartView.swift */; };
+		465CFF92CAC98EEA696A4725 /* DFWSeedData.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C22B85C890C99FCA59A329 /* DFWSeedData.swift */; };
+		4A25D975B4A82DC798799E6B /* TripListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDE4A57013B72394D3AB1060 /* TripListView.swift */; };
+		51E267AA824B45E17CBCBA8C /* CarPlaySceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 628598BEFFB674B4C3B2E8B6 /* CarPlaySceneDelegate.swift */; };
+		589C8EABDA8DC0C5D939B084 /* UserCorrection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A9AFBE15FF1230ACE76D7E2 /* UserCorrection.swift */; };
+		5A6843988477ABB1F8F3227C /* RouteWaypoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C76B35C9FEE28296447B2E9 /* RouteWaypoint.swift */; };
+		5D284839AA0F917C5E28544A /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2C4E8E398ABBDFD94E98987 /* LocationService.swift */; };
+		65F7191D93DAA98571EBA592 /* PDFExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E82AEEAEE78121A40A1BE21 /* PDFExporter.swift */; };
+		6638AC273EA3BFDE730ECD9B /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD931B85A2D1E8FCD5E8F99 /* NotificationService.swift */; };
+		677EF442D2FC6FD8261B0BC2 /* MockLocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D69D1CDACBF88AFE99925CE /* MockLocationService.swift */; };
+		70C6193F46140FF23ABFE4EA /* TollEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = D84DB2428ABD9A09C2EA01A6 /* TollEvent.swift */; };
+		80C9D03E766252E31CC63022 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC3E6C65D0F9667936CF3AD1 /* SettingsView.swift */; };
+		84287414568AB1FDEC2B7D61 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3A58BA8CF42582C4492C753 /* DashboardViewModel.swift */; };
+		902E067600BFA686E63B5D2C /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D1F914E15A31E19A5087A27 /* DashboardView.swift */; };
+		9839717BCF342F6049C6BE7A /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99C0B16CE0BA5138223C7559 /* OnboardingView.swift */; };
+		A544CB8E012C7FCFCCCA68CB /* CSVExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DAEE48D7B2B5CFB1BA37D7C /* CSVExporter.swift */; };
+		A7B4626F0891162052FF05B5 /* TripViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93D39CBEA977C56A7D7A268E /* TripViewModel.swift */; };
+		AAAB4DC44F9C457C585712E9 /* Trip.swift in Sources */ = {isa = PBXBuildFile; fileRef = F141ABDE3E9406D2BE5C915D /* Trip.swift */; };
+		AF841C5EBB56F8E605B018BB /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57A6831A3585CE5484FE8F6F /* SettingsViewModel.swift */; };
+		B096568CBE2BE6F7AD56C10A /* TollEventRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E7C3D9083C34464900EDB3E /* TollEventRow.swift */; };
+		B3E438524435BCF4538CBCA8 /* CoreDataStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC638F69AB0B843761C5069D /* CoreDataStack.swift */; };
+		C849A2D2EC3D4BBDC4FC9BBE /* TripDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAC99BC06910EC7CB80B0404 /* TripDetailView.swift */; };
+		C87AC3CFB95679C32E826FA2 /* TollGantry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 042B28BDD9FA5A6D014076CF /* TollGantry.swift */; };
+		D2829CB7CEEF43C25924F0E0 /* TollTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B753204789C9D47D7964ED40 /* TollTrackerApp.swift */; };
+		FF70C8037D852D45136EE07E /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B1A8810E9F826AD0AC79904 /* PaywallView.swift */; };
+		FFADF8EF1F515804E37F6299 /* StoreKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE5AF94BE5A91F02A52668BF /* StoreKitManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		042B28BDD9FA5A6D014076CF /* TollGantry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TollGantry.swift; sourceTree = "<group>"; };
+		0B214AF8FEDF011DD8E9A800 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		2C9944A9CFE2CEF8E2F1655E /* SpendingChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpendingChartView.swift; sourceTree = "<group>"; };
+		2DAEE48D7B2B5CFB1BA37D7C /* CSVExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVExporter.swift; sourceTree = "<group>"; };
+		351E357812AE2D71E89A0583 /* PriceSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceSource.swift; sourceTree = "<group>"; };
+		3A059EC17ED447F9F77B84AD /* TollTracker.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TollTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3FD931B85A2D1E8FCD5E8F99 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		46918A5B5CCE9E8D35545F41 /* TollDetectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TollDetectionService.swift; sourceTree = "<group>"; };
+		48EDBF0E566BF8C602320737 /* CarPlayWidgetTemplate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlayWidgetTemplate.swift; sourceTree = "<group>"; };
+		4C76B35C9FEE28296447B2E9 /* RouteWaypoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteWaypoint.swift; sourceTree = "<group>"; };
+		4D69D1CDACBF88AFE99925CE /* MockLocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockLocationService.swift; sourceTree = "<group>"; };
+		57A6831A3585CE5484FE8F6F /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		5D1F914E15A31E19A5087A27 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		5E7C3D9083C34464900EDB3E /* TollEventRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TollEventRow.swift; sourceTree = "<group>"; };
+		5E82AEEAEE78121A40A1BE21 /* PDFExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFExporter.swift; sourceTree = "<group>"; };
+		5FB1935431F6CF0C75E858CB /* ExportViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportViewModel.swift; sourceTree = "<group>"; };
+		628598BEFFB674B4C3B2E8B6 /* CarPlaySceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlaySceneDelegate.swift; sourceTree = "<group>"; };
+		6A2B28557BC56E3EBF6293D1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7A9AFBE15FF1230ACE76D7E2 /* UserCorrection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserCorrection.swift; sourceTree = "<group>"; };
+		86765D0D934E8697383F2993 /* TripDetectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripDetectionService.swift; sourceTree = "<group>"; };
+		93D39CBEA977C56A7D7A268E /* TripViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripViewModel.swift; sourceTree = "<group>"; };
+		99C0B16CE0BA5138223C7559 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		9B1A8810E9F826AD0AC79904 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		A2C4E8E398ABBDFD94E98987 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		B103F282A1B18DCEF6F4D05D /* TollTracker.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TollTracker.entitlements; sourceTree = "<group>"; };
+		B753204789C9D47D7964ED40 /* TollTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TollTrackerApp.swift; sourceTree = "<group>"; };
+		BBD82A749C26A40E682F49AB /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
+		BC3E6C65D0F9667936CF3AD1 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BE5AF94BE5A91F02A52668BF /* StoreKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreKitManager.swift; sourceTree = "<group>"; };
+		CFBEC8FF34F0ED76B6E119E0 /* TripTollResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripTollResolver.swift; sourceTree = "<group>"; };
+		D3A58BA8CF42582C4492C753 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		D84DB2428ABD9A09C2EA01A6 /* TollEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TollEvent.swift; sourceTree = "<group>"; };
+		D8C9850CA65631F31078D026 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		E037A2AD2D38E40FC79A2DB9 /* TollTracker.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = TollTracker.xcdatamodel; sourceTree = "<group>"; };
+		E67C3D42924A3BAAAA766A01 /* PriceCorrectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceCorrectionView.swift; sourceTree = "<group>"; };
+		EAC99BC06910EC7CB80B0404 /* TripDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripDetailView.swift; sourceTree = "<group>"; };
+		EDE4A57013B72394D3AB1060 /* TripListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripListView.swift; sourceTree = "<group>"; };
+		F141ABDE3E9406D2BE5C915D /* Trip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trip.swift; sourceTree = "<group>"; };
+		F6B2B786D761A14960735C53 /* TollPricingAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TollPricingAPI.swift; sourceTree = "<group>"; };
+		F8C22B85C890C99FCA59A329 /* DFWSeedData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DFWSeedData.swift; sourceTree = "<group>"; };
+		FC638F69AB0B843761C5069D /* CoreDataStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataStack.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		16DA52B2F03D0DE8284C51B3 /* Export */ = {
+			isa = PBXGroup;
+			children = (
+				2DAEE48D7B2B5CFB1BA37D7C /* CSVExporter.swift */,
+				5E82AEEAEE78121A40A1BE21 /* PDFExporter.swift */,
+			);
+			path = Export;
+			sourceTree = "<group>";
+		};
+		251B002D77DBEAA00EF10686 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A2C4E8E398ABBDFD94E98987 /* LocationService.swift */,
+				4D69D1CDACBF88AFE99925CE /* MockLocationService.swift */,
+				3FD931B85A2D1E8FCD5E8F99 /* NotificationService.swift */,
+				46918A5B5CCE9E8D35545F41 /* TollDetectionService.swift */,
+				F6B2B786D761A14960735C53 /* TollPricingAPI.swift */,
+				86765D0D934E8697383F2993 /* TripDetectionService.swift */,
+				CFBEC8FF34F0ED76B6E119E0 /* TripTollResolver.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2C641BDCEE85E49B64CE903D /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				99C0B16CE0BA5138223C7559 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		3631E8B2A4B66337761216E6 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				351E357812AE2D71E89A0583 /* PriceSource.swift */,
+				4C76B35C9FEE28296447B2E9 /* RouteWaypoint.swift */,
+				D84DB2428ABD9A09C2EA01A6 /* TollEvent.swift */,
+				042B28BDD9FA5A6D014076CF /* TollGantry.swift */,
+				F141ABDE3E9406D2BE5C915D /* Trip.swift */,
+				7A9AFBE15FF1230ACE76D7E2 /* UserCorrection.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		4CDDED2FFF50697B67E5ADF9 /* Export */ = {
+			isa = PBXGroup;
+			children = (
+				BBD82A749C26A40E682F49AB /* ExportView.swift */,
+			);
+			path = Export;
+			sourceTree = "<group>";
+		};
+		6524EC379A9605D241638C1E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3A059EC17ED447F9F77B84AD /* TollTracker.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		652EF8E64105C1268AA83D18 /* CarPlay */ = {
+			isa = PBXGroup;
+			children = (
+				628598BEFFB674B4C3B2E8B6 /* CarPlaySceneDelegate.swift */,
+				48EDBF0E566BF8C602320737 /* CarPlayWidgetTemplate.swift */,
+			);
+			path = CarPlay;
+			sourceTree = "<group>";
+		};
+		68496997F2C428D876F1ADB9 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				6A2B28557BC56E3EBF6293D1 /* Assets.xcassets */,
+				F8C22B85C890C99FCA59A329 /* DFWSeedData.swift */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		937190709872F20709CA1293 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				D3A58BA8CF42582C4492C753 /* DashboardViewModel.swift */,
+				5FB1935431F6CF0C75E858CB /* ExportViewModel.swift */,
+				57A6831A3585CE5484FE8F6F /* SettingsViewModel.swift */,
+				93D39CBEA977C56A7D7A268E /* TripViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		9A381ADBB1746ED0E6582DB7 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				FC638F69AB0B843761C5069D /* CoreDataStack.swift */,
+				1B6D1C581C603CF0DC118638 /* TollTracker.xcdatamodeld */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		9F0CD0810AA24A17F07B283C /* TollTracker */ = {
+			isa = PBXGroup;
+			children = (
+				F856A363A695BEB981CF0876 /* App */,
+				652EF8E64105C1268AA83D18 /* CarPlay */,
+				16DA52B2F03D0DE8284C51B3 /* Export */,
+				3631E8B2A4B66337761216E6 /* Models */,
+				9A381ADBB1746ED0E6582DB7 /* Persistence */,
+				FBB346F40D0988DB3DF02352 /* Premium */,
+				68496997F2C428D876F1ADB9 /* Resources */,
+				251B002D77DBEAA00EF10686 /* Services */,
+				937190709872F20709CA1293 /* ViewModels */,
+				E4AB4A66138F652655E5EE75 /* Views */,
+			);
+			path = TollTracker;
+			sourceTree = "<group>";
+		};
+		AA6ED3423CC5A7FA21534240 /* Trips */ = {
+			isa = PBXGroup;
+			children = (
+				EAC99BC06910EC7CB80B0404 /* TripDetailView.swift */,
+				EDE4A57013B72394D3AB1060 /* TripListView.swift */,
+			);
+			path = Trips;
+			sourceTree = "<group>";
+		};
+		B1181109FDD19489945914DB = {
+			isa = PBXGroup;
+			children = (
+				9F0CD0810AA24A17F07B283C /* TollTracker */,
+				6524EC379A9605D241638C1E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CDE66215469267F99125487E /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				5D1F914E15A31E19A5087A27 /* DashboardView.swift */,
+				E67C3D42924A3BAAAA766A01 /* PriceCorrectionView.swift */,
+				2C9944A9CFE2CEF8E2F1655E /* SpendingChartView.swift */,
+				5E7C3D9083C34464900EDB3E /* TollEventRow.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		DE55F764E11AE9B9CF355E05 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				BC3E6C65D0F9667936CF3AD1 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		E4AB4A66138F652655E5EE75 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CDE66215469267F99125487E /* Dashboard */,
+				4CDDED2FFF50697B67E5ADF9 /* Export */,
+				2C641BDCEE85E49B64CE903D /* Onboarding */,
+				DE55F764E11AE9B9CF355E05 /* Settings */,
+				AA6ED3423CC5A7FA21534240 /* Trips */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F856A363A695BEB981CF0876 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D8C9850CA65631F31078D026 /* AppDelegate.swift */,
+				0B214AF8FEDF011DD8E9A800 /* Info.plist */,
+				B103F282A1B18DCEF6F4D05D /* TollTracker.entitlements */,
+				B753204789C9D47D7964ED40 /* TollTrackerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		FBB346F40D0988DB3DF02352 /* Premium */ = {
+			isa = PBXGroup;
+			children = (
+				9B1A8810E9F826AD0AC79904 /* PaywallView.swift */,
+				BE5AF94BE5A91F02A52668BF /* StoreKitManager.swift */,
+			);
+			path = Premium;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D11402F7896BC43FAA8862F2 /* TollTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 18372356600D0A7C15CA7C8A /* Build configuration list for PBXNativeTarget "TollTracker" */;
+			buildPhases = (
+				46B29BF4DF5BD5950981FCB9 /* Sources */,
+				BCBBC177B1EA5B0D8D06C847 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TollTracker;
+			packageProductDependencies = (
+			);
+			productName = TollTracker;
+			productReference = 3A059EC17ED447F9F77B84AD /* TollTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		035204B509577366500A318D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = CA225DEF93BBD3B7894969AF /* Build configuration list for PBXProject "TollTracker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B1181109FDD19489945914DB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6524EC379A9605D241638C1E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D11402F7896BC43FAA8862F2 /* TollTracker */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BCBBC177B1EA5B0D8D06C847 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1508E68AECB481DAFE192BA8 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		46B29BF4DF5BD5950981FCB9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				226077DAC6B145EC913D4F33 /* AppDelegate.swift in Sources */,
+				A544CB8E012C7FCFCCCA68CB /* CSVExporter.swift in Sources */,
+				51E267AA824B45E17CBCBA8C /* CarPlaySceneDelegate.swift in Sources */,
+				28B0B34325F7A51CC417E718 /* CarPlayWidgetTemplate.swift in Sources */,
+				B3E438524435BCF4538CBCA8 /* CoreDataStack.swift in Sources */,
+				465CFF92CAC98EEA696A4725 /* DFWSeedData.swift in Sources */,
+				902E067600BFA686E63B5D2C /* DashboardView.swift in Sources */,
+				84287414568AB1FDEC2B7D61 /* DashboardViewModel.swift in Sources */,
+				09B192FC8EBF8CBDEB93550D /* ExportView.swift in Sources */,
+				23CB84D6D7229F5E752385CB /* ExportViewModel.swift in Sources */,
+				5D284839AA0F917C5E28544A /* LocationService.swift in Sources */,
+				677EF442D2FC6FD8261B0BC2 /* MockLocationService.swift in Sources */,
+				6638AC273EA3BFDE730ECD9B /* NotificationService.swift in Sources */,
+				9839717BCF342F6049C6BE7A /* OnboardingView.swift in Sources */,
+				65F7191D93DAA98571EBA592 /* PDFExporter.swift in Sources */,
+				FF70C8037D852D45136EE07E /* PaywallView.swift in Sources */,
+				36E2BF3DE7CE72ABCF0B692B /* PriceCorrectionView.swift in Sources */,
+				35B1935EF55DD9F6E29219EF /* PriceSource.swift in Sources */,
+				5A6843988477ABB1F8F3227C /* RouteWaypoint.swift in Sources */,
+				80C9D03E766252E31CC63022 /* SettingsView.swift in Sources */,
+				AF841C5EBB56F8E605B018BB /* SettingsViewModel.swift in Sources */,
+				3B7758A5B9B359312B9FE42D /* SpendingChartView.swift in Sources */,
+				FFADF8EF1F515804E37F6299 /* StoreKitManager.swift in Sources */,
+				251F88169C8FF9404C00F9B6 /* TollDetectionService.swift in Sources */,
+				70C6193F46140FF23ABFE4EA /* TollEvent.swift in Sources */,
+				B096568CBE2BE6F7AD56C10A /* TollEventRow.swift in Sources */,
+				C87AC3CFB95679C32E826FA2 /* TollGantry.swift in Sources */,
+				0A92FC60C5E2E3083CB6B78C /* TollPricingAPI.swift in Sources */,
+				23AD792DC84756B9F6363ABE /* TollTracker.xcdatamodeld in Sources */,
+				D2829CB7CEEF43C25924F0E0 /* TollTrackerApp.swift in Sources */,
+				AAAB4DC44F9C457C585712E9 /* Trip.swift in Sources */,
+				C849A2D2EC3D4BBDC4FC9BBE /* TripDetailView.swift in Sources */,
+				2F67B5E414250CFF113E13EB /* TripDetectionService.swift in Sources */,
+				4A25D975B4A82DC798799E6B /* TripListView.swift in Sources */,
+				09B5AD15C0885FF22A3D1248 /* TripTollResolver.swift in Sources */,
+				A7B4626F0891162052FF05B5 /* TripViewModel.swift in Sources */,
+				589C8EABDA8DC0C5D939B084 /* UserCorrection.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2AC9B477E54BA8C8BF3C8EE1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TollTracker/App/TollTracker.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = TollTracker/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tollme.tolltracker;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2CF8DFE4EE7F3715F4DE36E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		6A0E936318F2810ABCDCBB8B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TollTracker/App/TollTracker.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = TollTracker/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tollme.tolltracker;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		81F9B19F9F48658D616E5CC4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		18372356600D0A7C15CA7C8A /* Build configuration list for PBXNativeTarget "TollTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2AC9B477E54BA8C8BF3C8EE1 /* Debug */,
+				6A0E936318F2810ABCDCBB8B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CA225DEF93BBD3B7894969AF /* Build configuration list for PBXProject "TollTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81F9B19F9F48658D616E5CC4 /* Debug */,
+				2CF8DFE4EE7F3715F4DE36E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		1B6D1C581C603CF0DC118638 /* TollTracker.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				E037A2AD2D38E40FC79A2DB9 /* TollTracker.xcdatamodel */,
+			);
+			currentVersion = E037A2AD2D38E40FC79A2DB9 /* TollTracker.xcdatamodel */;
+			path = TollTracker.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 035204B509577366500A318D /* Project object */;
+}
