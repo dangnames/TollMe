@@ -24,9 +24,9 @@ targets:
       properties:
         CFBundleDisplayName: Toll Tracker
         LSRequiresIPhoneOS: true
-        NSLocationAlwaysAndWhenInUseUsageDescription: "Toll Tracker needs background location access to detect tolls while you drive. Your location data never leaves your device."
-        NSLocationWhenInUseUsageDescription: "Toll Tracker uses your location to detect nearby toll gantries."
-        NSLocationAlwaysUsageDescription: "Toll Tracker needs background location access to detect tolls while you drive. Your location data never leaves your device."
+        NSLocationAlwaysAndWhenInUseUsageDescription: "Toll Tracker needs background location access to record your drives and detect tolls. Trip history stays on your iPhone. If you add a TollGuru API key, sampled points from each trip's route are sent to TollGuru to identify tolls."
+        NSLocationWhenInUseUsageDescription: "Toll Tracker uses your location to record your drives and detect tolls. Trip history stays on your iPhone. If you add a TollGuru API key, sampled points from each trip's route are sent to TollGuru to identify tolls."
+        NSLocationAlwaysUsageDescription: "Toll Tracker needs background location access to record your drives and detect tolls. Trip history stays on your iPhone. If you add a TollGuru API key, sampled points from each trip's route are sent to TollGuru to identify tolls."
         UIBackgroundModes:
           - location
         UIApplicationSceneManifest:
@@ -37,6 +37,7 @@ targets:
                 UISceneDelegateClassName: $(PRODUCT_MODULE_NAME).SceneDelegate
             CPTemplateApplicationSceneSessionRoleApplication:
               - UISceneConfigurationName: CarPlay Configuration
+                UISceneClassName: CPTemplateApplicationScene
                 UISceneDelegateClassName: $(PRODUCT_MODULE_NAME).CarPlaySceneDelegate
         UILaunchScreen: {}
         UISupportedInterfaceOrientations:
@@ -48,3 +49,7 @@ targets:
           - UIInterfaceOrientationLandscapeRight
     entitlements:
       path: TollTracker/App/TollTracker.entitlements
+      properties:
+        # Driving Task CarPlay app (CPInformationTemplate). Apple must approve
+        # this entitlement on the App ID before device/TestFlight builds sign.
+        com.apple.developer.carplay-driving-task: true
