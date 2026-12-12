@@ -30,7 +30,7 @@ struct SettingsView: View {
                 } header: {
                     Text("Toll Detection")
                 } footer: {
-                    Text("Toll Tracker sends the start, end, and a handful of intermediate points from each trip to TollGuru, which identifies which tolls fall on the most likely route. A free API key covers ~1000 trips per month.")
+                    Text("With a key set, Toll Tracker sends the start, end, and up to 18 intermediate points of each trip, plus its start time, to TollGuru, which identifies the tolls on the most likely route. Without a key, nothing is sent. A free API key covers ~1000 trips per month.")
                 }
                 .listRowBackground(Color.tollCardBackground)
 
@@ -73,7 +73,7 @@ struct SettingsView: View {
                     HStack {
                         Image(systemName: "lock.shield.fill")
                             .foregroundStyle(Color.tollGreen)
-                        Text("All data stays on your device")
+                        Text("Trip history stays on your iPhone")
                             .font(.subheadline)
                     }
                 }
@@ -131,23 +131,23 @@ struct PrivacyPolicyView: View {
                 Group {
                     Text("Your Privacy Matters")
                         .font(.headline)
-                    Text("Toll Tracker is designed with privacy as a core principle. All your toll and location data stays on your device. We never collect, store, or transmit your personal information.")
+                    Text("Toll Tracker is designed with privacy as a core principle. Your toll events and trip history are stored on your iPhone. The only location data that leaves your iPhone goes to TollGuru, and only if you add a TollGuru API key (see Network Calls).")
 
                     Text("Location Data")
                         .font(.headline)
-                    Text("Location data is used solely to detect toll gantries as you drive. This data is processed on-device and is never sent to any server. Background location access is required to detect tolls while the app is not in the foreground.")
+                    Text("Location data is used to record your drives and detect tolls. Background location access is required to detect tolls while the app is not in the foreground. Your full GPS trace stays on your iPhone; only the sampled points described below are sent to TollGuru.")
 
                     Text("Network Calls")
                         .font(.headline)
-                    Text("After each trip ends, Toll Tracker sends the start, end, and up to ~18 intermediate lat/lng points from the trip to TollGuru, which identifies which tolls fall on the route. No account or device identifier is sent — only the coordinates. You can disable this by removing your API key in Settings.")
+                    Text("If you add a TollGuru API key, Toll Tracker sends the start, end, and up to 18 intermediate lat/lng points of a trip, plus the trip's start time, to TollGuru (apis.tollguru.com) when the trip ends or when you re-scan it. TollGuru uses them to identify the tolls on your route. If you pass a toll the app has no price for, it also sends that toll's location to TollGuru to look up the price. Requests include your TollGuru API key, which links them to your TollGuru account; no other account or device identifier is sent. TollGuru's privacy policy covers what it does with this data. Remove your API key in Settings to stop all TollGuru requests.")
 
                     Text("Data Storage")
                         .font(.headline)
-                    Text("All toll events, trip history, and price corrections are stored locally on your device using Core Data. You can delete all data at any time from the Settings screen.")
+                    Text("All toll events, trip history (including each trip's GPS trace), and price corrections are stored locally on your iPhone using Core Data. You can delete all data at any time from the Settings screen.")
 
                     Text("Analytics & Tracking")
                         .font(.headline)
-                    Text("Toll Tracker contains zero analytics, zero tracking, and zero third-party SDKs. We don't know who you are, where you drive, or how much you spend on tolls.")
+                    Text("Toll Tracker contains zero analytics, zero tracking, and zero third-party SDKs. Apart from the TollGuru requests above, the app doesn't send your location, trips, or toll spending anywhere.")
                 }
                 .font(.body)
             }

@@ -80,7 +80,7 @@ struct OnboardingView: View {
             Text("Location Access")
                 .font(.title2.weight(.bold))
 
-            Text("We need background location to detect tolls while you drive. Your location data never leaves your device.")
+            Text("We need background location to record your drives and detect tolls. Trip history stays on your iPhone. If you add a TollGuru API key, sampled points from each trip's route are sent to TollGuru to identify tolls.")
                 .font(.body)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
